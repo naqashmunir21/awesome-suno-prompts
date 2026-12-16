@@ -1035,6 +1035,7 @@ This repository is licensed under [CC0 1.0 Universal](LICENSE) (Public Domain). 
 ### Music Generation Platforms
 - **[Suno AI](https://suno.com)** - Text-to-music platform (where these prompts work)
 - **[Udio](https://udio.com)** - Alternative AI music generator
+- **[MusicToVideo Flow Music](https://musictovideo.im/flow-music)** - Browser ambient and focus soundtrack generator with no-login preview and non-expiring credit packs
 
 ### Communities
 - **[r/SunoAI](https://reddit.com/r/SunoAI)** - Reddit community (45k+ members)
